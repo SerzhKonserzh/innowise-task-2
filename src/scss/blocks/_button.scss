@@ -1,7 +1,7 @@
 @use '../global/variables';
 
 .button {
-  padding: 11.5px 24px;
+  padding: 12px 23px;
   font-family: variables.$ff-inter;
   font-weight: 600;
   font-size: 0.875rem;
@@ -12,5 +12,13 @@
   &_dark {
     background-color: variables.$btn-bg;
     color: variables.$main-bg;
+  }
+
+  &_arrow {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    padding: 12px 0;
+    border: 0;
   }
 }

@@ -1,9 +1,18 @@
 @use "../global/variables";
 
 .text-block {
-  display: flex;
-  justify-content: space-between;
-  gap: 74px;
+  &__description {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+  }
+
+  &__tag {
+    font-family: variables.$ff-poppins;
+    font-weight: 500;
+    font-size: 1.125rem;
+    line-height: 145%;
+  }
 
   &__title {
     display: flex;
@@ -20,7 +29,7 @@
     flex-direction: column;
     gap: 24px;
     width: 599px;
-    padding: 12px 0 21px;
+    padding: 9px 0 21px;
   }
 
   &__text {
@@ -30,7 +39,35 @@
     font-family: variables.$ff-poppins;
     font-weight: 400;
     font-size: 1.125rem;
-    line-height: 145%;
+    line-height: 150%;
+    &_small {
+      font-size: 1rem;
+    }
+    &_higher {
+      line-height: 160%;
+    }
+  }
+
+  &__details {
+    display: flex;
+    gap: 24px;
+  }
+
+  &__point {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    &_small {
+      max-width: 277px;
+    }
+  }
+
+  &__subtitle {
+    margin: 0;
+    font-family: variables.$ff-poppins;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 210%;
   }
 
   &__buttons {

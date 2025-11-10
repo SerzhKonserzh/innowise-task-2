@@ -1,0 +1,23 @@
+@use "../global/variables";
+
+.discover {
+  padding: 111.5px 0;
+  background-color: variables.$secondary-bg;
+
+  &__wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 48px;
+  }
+
+  &__img {
+    border-radius: 8px;
+  }
+}
