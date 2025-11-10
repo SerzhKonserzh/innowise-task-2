@@ -54,7 +54,7 @@ button:hover {
 .container {
   margin: 0 auto;
   padding: 0 80px;
-  max-width: 1380px;
+  max-width: 1440px;
 }
 
 .visually-hidden {
@@ -103,7 +103,6 @@ button:hover {
   font-weight: 400;
   font-size: 1rem;
   line-height: 100%;
-  letter-spacing: 0.45px;
 }
 
 .header {
@@ -112,6 +111,9 @@ button:hover {
   padding: 14px 24px;
 }
 
+.hero {
+  padding: 0 0 70px 0;
+}
 .hero__img {
   width: 100%;
   max-height: 595px;
@@ -126,18 +128,20 @@ button:hover {
   gap: 74px;
 }
 .text-block__title {
+  display: flex;
+  align-self: center;
   margin: 0;
   font-family: "Montserrat", "Arial", sans-serif;
   font-weight: 700;
   font-size: 3.25rem;
   line-height: 128%;
-  letter-spacing: 0.4px;
 }
 .text-block__content {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  max-width: 599px;
+  width: 599px;
+  padding: 12px 0 21px;
 }
 .text-block__text {
   display: flex;
@@ -146,7 +150,7 @@ button:hover {
   font-family: "Poppins", "Arial", sans-serif;
   font-weight: 400;
   font-size: 1.125rem;
-  line-height: 160%;
+  line-height: 145%;
 }
 .text-block__buttons {
   display: flex;

@@ -6,19 +6,21 @@
   gap: 74px;
 
   &__title {
+    display: flex;
+    align-self: center;
     margin: 0;
     font-family: variables.$ff-montserrat;
     font-weight: 700;
     font-size: 3.25rem;
     line-height: 128%;
-    letter-spacing: 0.4px;
   }
 
   &__content {
     display: flex;
     flex-direction: column;
     gap: 24px;
-    max-width: 599px;
+    width: 599px;
+    padding: 12px 0 21px;
   }
 
   &__text {
@@ -28,7 +30,7 @@
     font-family: variables.$ff-poppins;
     font-weight: 400;
     font-size: 1.125rem;
-    line-height: 160%;
+    line-height: 145%;
   }
 
   &__buttons {
