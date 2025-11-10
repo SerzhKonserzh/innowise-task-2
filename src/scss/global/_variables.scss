@@ -1,16 +1,16 @@
 //Colors
 
-$main-bg: #FFFFFF;
-$secondary-bg: #F9F8FE;
-$btn-bg: #000000;
+$main-bg: #FFFFFF !default;
+$secondary-bg: #F9F8FE !default;
+$btn-bg: #000000 !default;
 
 // Typography
 
-$ff-inter: "Inter", "Arial", sans-serif;
-$ff-montserrat: "Montserrat", "Arial", sans-serif;
-$ff-poppins: "Poppins", "Arial", sans-serif;
+$ff-inter: "Inter", "Arial", sans-serif !default;
+$ff-montserrat: "Montserrat", "Arial", sans-serif !default;
+$ff-poppins: "Poppins", "Arial", sans-serif !default;
 
 // Viewport
 
-$vp-tablet: 768px;
-$vp-mobile: 320px;
+$vp-tablet: 768px !default;
+$vp-mobile: 320px !default;

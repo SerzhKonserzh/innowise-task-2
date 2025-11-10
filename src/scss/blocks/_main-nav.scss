@@ -1,0 +1,26 @@
+@use "../global/variables";
+
+.main-nav {
+  display: flex;
+  align-items: center;
+
+  &__list {
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__item {
+    padding: 0 8px;
+  }
+
+  &__link {
+    display: flex;
+    font-family: variables.$ff-inter;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 100%;
+    letter-spacing: 0.45px;
+  }
+}

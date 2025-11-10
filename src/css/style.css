@@ -1,0 +1,106 @@
+@font-face {
+  font-family: "Inter";
+  src: url("./../../fonts/Inter-Regular.woff2") format("woff2"), url("./../../fonts/Inter-Regular.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("./../../fonts/Inter-SemiBold.woff2") format("woff2"), url("./../../fonts/Inter-SemiBold.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("./../../fonts/Montserrat-Bold.woff2") format("woff2"), url("./../../fonts/Montserrat-Bold.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("./../../fonts/Poppins-Regular.woff2") format("woff2"), url("./../../fonts/Poppins-Regular.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("./../../fonts/Poppins-Medium.woff2") format("woff2"), url("./../../fonts/Poppins-Medium.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("./../../fonts/Poppins-Bold.woff2") format("woff2"), url("./../../fonts/Poppins-Bold.woff") format("woff");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+}
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+}
+button:hover {
+  cursor: pointer;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 80px;
+  max-width: 1380px;
+}
+
+.button {
+  padding: 11.5px 24px;
+  font-family: "Inter", "Arial", sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 100%;
+  border: 1px solid #000000;
+  border-radius: 8px;
+}
+.button_dark {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+}
+.main-nav__list {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+.main-nav__item {
+  padding: 0 8px;
+}
+.main-nav__link {
+  display: flex;
+  font-family: "Inter", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 100%;
+  letter-spacing: 0.45px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 24px;
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,16 @@
+@use '../global/variables';
+
+.button {
+  padding: 11.5px 24px;
+  font-family: variables.$ff-inter;
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 100%;
+  border: 1px solid variables.$btn-bg;
+  border-radius: 8px;
+
+  &_dark {
+    background-color: variables.$btn-bg;
+    color: variables.$main-bg;
+  }
+}
