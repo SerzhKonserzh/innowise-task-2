@@ -116,4 +116,45 @@ button:hover {
   display: flex;
   justify-content: space-between;
   padding: 14px 24px;
+}
+
+.hero__img {
+  width: 100%;
+  max-height: 595px;
+  object-fit: cover;
+  object-position: bottom;
+  margin: 0 0 74px 0;
+}
+
+.text-block {
+  display: flex;
+  justify-content: space-between;
+  gap: 74px;
+}
+.text-block__title {
+  margin: 0;
+  font-family: "Montserrat", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 3.25rem;
+  line-height: 128%;
+  letter-spacing: 0.4px;
+}
+.text-block__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 599px;
+}
+.text-block__text {
+  display: flex;
+  align-self: center;
+  margin: 0;
+  font-family: "Poppins", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 160%;
+}
+.text-block__buttons {
+  display: flex;
+  gap: 16px;
 }/*# sourceMappingURL=style.css.map */

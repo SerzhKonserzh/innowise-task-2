@@ -1,0 +1,38 @@
+@use "../global/variables";
+
+.text-block {
+  display: flex;
+  justify-content: space-between;
+  gap: 74px;
+
+  &__title {
+    margin: 0;
+    font-family: variables.$ff-montserrat;
+    font-weight: 700;
+    font-size: 3.25rem;
+    line-height: 128%;
+    letter-spacing: 0.4px;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 599px;
+  }
+
+  &__text {
+    display: flex;
+    align-self: center;
+    margin: 0;
+    font-family: variables.$ff-poppins;
+    font-weight: 400;
+    font-size: 1.125rem;
+    line-height: 160%;
+  }
+
+  &__buttons {
+    display: flex;
+    gap: 16px;
+  }
+}
