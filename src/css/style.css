@@ -34,6 +34,12 @@
   font-style: normal;
   font-weight: 700;
 }
+@media (max-width: 1024px) {
+  html {
+    font-size: 14px;
+  }
+}
+
 li {
   list-style: none;
 }
@@ -224,6 +230,12 @@ button:hover {
 .text-block__point_small-gap {
   gap: 10px;
 }
+@media (max-width: 1024px) {
+  .text-block__point_centered-laptop {
+    align-items: center;
+    text-align: center;
+  }
+}
 .text-block__percent {
   font-family: "Poppins", "Arial", sans-serif;
   font-weight: 700;
@@ -254,6 +266,11 @@ button:hover {
 .subscribe-form__wrapper {
   display: flex;
   gap: 16px;
+}
+@media (max-width: 1024px) {
+  .subscribe-form__wrapper_tablet-column {
+    flex-direction: column;
+  }
 }
 .subscribe-form__input {
   padding: 11.5px 16px;
@@ -338,6 +355,12 @@ button:hover {
   gap: 80px;
   align-items: center;
 }
+@media (max-width: 1024px) {
+  .discover__wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+}
 .discover__text {
   display: flex;
   flex-direction: column;
@@ -348,6 +371,11 @@ button:hover {
   border-radius: 8px;
   width: 100%;
   height: auto;
+}
+@media (max-width: 1024px) {
+  .discover__img {
+    width: 80%;
+  }
 }
 
 .features {
@@ -391,11 +419,22 @@ button:hover {
   align-items: center;
   gap: 80px;
 }
+@media (max-width: 1024px) {
+  .contact__wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+}
 .contact__text {
   display: flex;
   flex-direction: column;
   align-items: start;
   gap: 52px;
+}
+@media (max-width: 1024px) {
+  .contact__text {
+    align-items: center;
+  }
 }
 .contact__button {
   margin: 8px 0 0 0;
@@ -405,6 +444,12 @@ button:hover {
   border-radius: 8px;
   width: 100%;
   height: auto;
+}
+@media (max-width: 1024px) {
+  .contact__img {
+    margin: 0;
+    width: 80%;
+  }
 }
 
 .footer {
@@ -435,4 +480,9 @@ button:hover {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 66px;
+}
+@media (max-width: 1024px) {
+  .footer__links {
+    gap: 33px;
+  }
 }/*# sourceMappingURL=style.css.map */

@@ -1,4 +1,5 @@
 @use "../global/variables";
+@use "../global/mixins";
 
 .contact {
   padding: 90px 0;
@@ -9,6 +10,10 @@
     grid-template-columns: repeat(2, 1fr);
     align-items: center;
     gap: 80px;
+    @include mixins.vp-1024 {
+      display: flex;
+      flex-direction: column;
+    }
   }
 
   &__text {
@@ -16,6 +21,9 @@
     flex-direction: column;
     align-items: start;
     gap: 52px;
+    @include mixins.vp-1024 {
+      align-items: center;
+    }
   }
 
   &__button {
@@ -27,5 +35,9 @@
     border-radius: 8px;
     width: 100%;
     height: auto;
+    @include mixins.vp-1024 {
+      margin: 0;
+      width: 80%;
+    }
   }
 }

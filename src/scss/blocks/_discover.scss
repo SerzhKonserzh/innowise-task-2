@@ -1,4 +1,5 @@
 @use "../global/variables";
+@use "../global/mixins";
 
 .discover {
   padding: 111.5px 0;
@@ -12,6 +13,10 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 80px;
     align-items: center;
+    @include mixins.vp-1024 {
+      display: flex;
+      flex-direction: column;
+    }
   }
 
   &__text {
@@ -25,5 +30,8 @@
     border-radius: 8px;
     width: 100%;
     height: auto;
+    @include mixins.vp-1024 {
+      width: 80%;
+    }
   }
 }
