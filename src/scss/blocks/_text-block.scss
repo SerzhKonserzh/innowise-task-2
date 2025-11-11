@@ -26,6 +26,12 @@
     font-weight: 700;
     font-size: 3.25rem;
     line-height: 128%;
+    &_centered {
+      text-align: center;
+    }
+    &_left {
+      align-self: start;
+    }
   }
 
   &__content {
@@ -38,7 +44,6 @@
 
   &__text {
     display: flex;
-    align-self: center;
     margin: 0;
     font-family: variables.$ff-poppins;
     font-weight: 400;
@@ -47,8 +52,24 @@
     &_small {
       font-size: 1rem;
     }
-    &_higher {
-      line-height: 160%;
+    &_centered {
+      align-self: center;
+    }
+    &_contact {
+      line-height: 100%;
+    }
+  }
+
+  &__link {
+    font-family: variables.$ff-poppins;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 160%;
+    &_underline {
+      text-decoration: underline;
+    }
+    &_wide {
+      letter-spacing: 0.5px;
     }
   }
 
@@ -64,6 +85,12 @@
 
     &_small-gap {
       gap: 16px;
+    }
+
+    &_column {
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
     }
   }
 
@@ -83,6 +110,9 @@
       align-items: center;
       text-align: center;
       gap: 17px;
+    }
+    &_small-gap {
+      gap: 10px;
     }
   }
 

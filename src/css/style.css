@@ -141,6 +141,12 @@ button:hover {
   font-size: 3.25rem;
   line-height: 128%;
 }
+.text-block__title_centered {
+  text-align: center;
+}
+.text-block__title_left {
+  align-self: start;
+}
 .text-block__content {
   display: flex;
   flex-direction: column;
@@ -150,7 +156,6 @@ button:hover {
 }
 .text-block__text {
   display: flex;
-  align-self: center;
   margin: 0;
   font-family: "Poppins", "Arial", sans-serif;
   font-weight: 400;
@@ -160,8 +165,23 @@ button:hover {
 .text-block__text_small {
   font-size: 1rem;
 }
-.text-block__text_higher {
+.text-block__text_centered {
+  align-self: center;
+}
+.text-block__text_contact {
+  line-height: 100%;
+}
+.text-block__link {
+  font-family: "Poppins", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
   line-height: 160%;
+}
+.text-block__link_underline {
+  text-decoration: underline;
+}
+.text-block__link_wide {
+  letter-spacing: 0.5px;
 }
 .text-block__details {
   display: flex;
@@ -174,6 +194,11 @@ button:hover {
 }
 .text-block__details_small-gap {
   gap: 16px;
+}
+.text-block__details_column {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
 }
 .text-block__point {
   display: flex;
@@ -192,6 +217,9 @@ button:hover {
   align-items: center;
   text-align: center;
   gap: 17px;
+}
+.text-block__point_small-gap {
+  gap: 10px;
 }
 .text-block__percent {
   font-family: "Poppins", "Arial", sans-serif;
@@ -212,6 +240,38 @@ button:hover {
 .text-block__buttons {
   display: flex;
   gap: 16px;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  gap: 16px;
+}
+.subscribe-form__wrapper {
+  display: flex;
+  gap: 16px;
+}
+.subscribe-form__input {
+  padding: 11.5px 16px;
+  width: 373px;
+  font-family: "Inter", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 100%;
+  border-radius: 8px;
+  border: 1px solid #000000;
+}
+.subscribe-form__input::placeholder {
+  color: #676767;
+}
+.subscribe-form__agreement {
+  text-align: center;
+  font-family: "Poppins", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 0.75rem;
+  line-height: 160%;
+  color: #676767;
 }
 
 .hero {
@@ -266,7 +326,6 @@ button:hover {
 }
 .features__text {
   display: flex;
-  text-align: center;
   flex-direction: column;
 }
 
@@ -285,34 +344,26 @@ button:hover {
   gap: 16px;
 }
 
-.subscribe-form {
+.contact {
+  padding: 90px 0;
+  background-color: #F9F8FE;
+}
+.contact__wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 80px;
+}
+.contact__text {
   display: flex;
   flex-direction: column;
-  align-self: center;
-  gap: 16px;
+  align-items: start;
+  gap: 52px;
 }
-.subscribe-form__wrapper {
-  display: flex;
-  gap: 16px;
+.contact__button {
+  margin: 8px 0 0 0;
 }
-.subscribe-form__input {
-  padding: 11.5px 16px;
-  width: 373px;
-  font-family: "Inter", "Arial", sans-serif;
-  font-weight: 400;
-  font-size: 0.875rem;
-  line-height: 100%;
+.contact__img {
+  margin: 208px 0 0;
   border-radius: 8px;
-  border: 1px solid #000000;
-}
-.subscribe-form__input::placeholder {
-  color: #676767;
-}
-.subscribe-form__agreement {
-  text-align: center;
-  font-family: "Poppins", "Arial", sans-serif;
-  font-weight: 400;
-  font-size: 0.75rem;
-  line-height: 160%;
-  color: #676767;
 }/*# sourceMappingURL=style.css.map */
