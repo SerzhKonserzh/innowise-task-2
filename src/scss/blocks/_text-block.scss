@@ -26,12 +26,16 @@
     font-weight: 700;
     font-size: 3.25rem;
     line-height: 128%;
+    &_centered {
+      text-align: center;
+      justify-self: center;
+    }
   }
 
   &__content {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 20px;
     width: 599px;
     padding: 9px 0 21px;
   }
@@ -43,7 +47,7 @@
     font-family: variables.$ff-poppins;
     font-weight: 400;
     font-size: 1.125rem;
-    line-height: 150%;
+    line-height: 160%;
     &_small {
       font-size: 1rem;
     }
@@ -66,7 +70,7 @@
   &__point {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 19px;
     max-width: 290px;
     &_small {
       max-width: 277px;
@@ -74,6 +78,11 @@
     &_three-elem {
       max-width: 394px;
       min-width: 120px;
+    }
+    &_centered {
+      align-items: center;
+      text-align: center;
+      gap: 17px;
     }
   }
 
@@ -86,7 +95,7 @@
     font-family: variables.$ff-poppins;
     font-weight: 700;
     font-size: 22px;
-    line-height: 210%;
+    line-height: 160%;
   }
 
   &__buttons {

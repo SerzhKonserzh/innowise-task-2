@@ -1,9 +1,12 @@
 .features {
   padding: 108px 0;
+  &_small {
+    padding: 99px 0 94px 0;
+  }
 
   &__wrapper {
     display: flex;
     flex-direction: column;
-    gap: 79px;
+    gap: 80px;
   }
 }
