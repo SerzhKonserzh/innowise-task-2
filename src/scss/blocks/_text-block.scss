@@ -4,14 +4,18 @@
   &__description {
     display: flex;
     flex-direction: column;
-    gap: 21px;
+    gap: 22px;
+
+    &_limit {
+      max-width: 848px;
+    }
   }
 
   &__tag {
     font-family: variables.$ff-poppins;
     font-weight: 500;
     font-size: 1.125rem;
-    line-height: 145%;
+    line-height: 150%;
   }
 
   &__title {
@@ -50,16 +54,31 @@
 
   &__details {
     display: flex;
+    flex-wrap: wrap;
     gap: 24px;
+
+    &_three-elem {
+      justify-content: center;
+      gap: 48px;
+    }
   }
 
   &__point {
     display: flex;
     flex-direction: column;
     gap: 16px;
+    max-width: 290px;
     &_small {
       max-width: 277px;
     }
+    &_three-elem {
+      max-width: 394px;
+      min-width: 120px;
+    }
+  }
+
+  &__img {
+    border-radius: 8px;
   }
 
   &__subtitle {

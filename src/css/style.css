@@ -118,6 +118,88 @@ button:hover {
   padding: 14px 24px;
 }
 
+.text-block__description {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.text-block__description_limit {
+  max-width: 848px;
+}
+.text-block__tag {
+  font-family: "Poppins", "Arial", sans-serif;
+  font-weight: 500;
+  font-size: 1.125rem;
+  line-height: 150%;
+}
+.text-block__title {
+  display: flex;
+  align-self: center;
+  margin: 0;
+  font-family: "Montserrat", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 3.25rem;
+  line-height: 128%;
+}
+.text-block__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 599px;
+  padding: 9px 0 21px;
+}
+.text-block__text {
+  display: flex;
+  align-self: center;
+  margin: 0;
+  font-family: "Poppins", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 150%;
+}
+.text-block__text_small {
+  font-size: 1rem;
+}
+.text-block__text_higher {
+  line-height: 160%;
+}
+.text-block__details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.text-block__details_three-elem {
+  justify-content: center;
+  gap: 48px;
+}
+.text-block__point {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 290px;
+}
+.text-block__point_small {
+  max-width: 277px;
+}
+.text-block__point_three-elem {
+  max-width: 394px;
+  min-width: 120px;
+}
+.text-block__img {
+  border-radius: 8px;
+}
+.text-block__subtitle {
+  margin: 0;
+  font-family: "Poppins", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 210%;
+}
+.text-block__buttons {
+  display: flex;
+  gap: 16px;
+}
+
 .hero {
   padding: 0 0 70px 0;
 }
@@ -153,68 +235,11 @@ button:hover {
   border-radius: 8px;
 }
 
-.text-block__description {
+.features {
+  padding: 108px 0;
+}
+.features__wrapper {
   display: flex;
   flex-direction: column;
-  gap: 21px;
-}
-.text-block__tag {
-  font-family: "Poppins", "Arial", sans-serif;
-  font-weight: 500;
-  font-size: 1.125rem;
-  line-height: 145%;
-}
-.text-block__title {
-  display: flex;
-  align-self: center;
-  margin: 0;
-  font-family: "Montserrat", "Arial", sans-serif;
-  font-weight: 700;
-  font-size: 3.25rem;
-  line-height: 128%;
-}
-.text-block__content {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  width: 599px;
-  padding: 9px 0 21px;
-}
-.text-block__text {
-  display: flex;
-  align-self: center;
-  margin: 0;
-  font-family: "Poppins", "Arial", sans-serif;
-  font-weight: 400;
-  font-size: 1.125rem;
-  line-height: 150%;
-}
-.text-block__text_small {
-  font-size: 1rem;
-}
-.text-block__text_higher {
-  line-height: 160%;
-}
-.text-block__details {
-  display: flex;
-  gap: 24px;
-}
-.text-block__point {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-.text-block__point_small {
-  max-width: 277px;
-}
-.text-block__subtitle {
-  margin: 0;
-  font-family: "Poppins", "Arial", sans-serif;
-  font-weight: 700;
-  font-size: 22px;
-  line-height: 210%;
-}
-.text-block__buttons {
-  display: flex;
-  gap: 16px;
+  gap: 79px;
 }/*# sourceMappingURL=style.css.map */
