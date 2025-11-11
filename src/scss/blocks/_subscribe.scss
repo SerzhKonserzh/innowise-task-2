@@ -1,0 +1,16 @@
+.subscribe {
+  padding: 108.5px 0;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  &__text {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    gap: 16px;
+  }
+}

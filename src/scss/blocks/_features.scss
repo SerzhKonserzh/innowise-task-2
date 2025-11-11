@@ -9,4 +9,10 @@
     flex-direction: column;
     gap: 80px;
   }
+
+  &__text {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+  }
 }
