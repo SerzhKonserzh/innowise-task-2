@@ -147,6 +147,9 @@ button:hover {
 .text-block__title_left {
   align-self: start;
 }
+.text-block__title_small {
+  font-size: 2rem;
+}
 .text-block__content {
   display: flex;
   flex-direction: column;
@@ -262,6 +265,9 @@ button:hover {
   border-radius: 8px;
   border: 1px solid #000000;
 }
+.subscribe-form__input_full-width {
+  width: 100%;
+}
 .subscribe-form__input::placeholder {
   color: #676767;
 }
@@ -272,6 +278,35 @@ button:hover {
   font-size: 0.75rem;
   line-height: 160%;
   color: #676767;
+}
+
+.link-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+}
+.link-list__title {
+  font-family: "Poppins", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 1.375rem;
+  line-height: 160%;
+}
+.link-list__list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0;
+  margin: 0;
+}
+.link-list__link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Poppins", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 160%;
 }
 
 .hero {
@@ -311,10 +346,12 @@ button:hover {
 }
 .discover__img {
   border-radius: 8px;
+  width: 100%;
+  height: auto;
 }
 
 .features {
-  padding: 108px 0;
+  padding: 109px 0;
 }
 .features_small-padding {
   padding: 99px 0 94px 0;
@@ -366,4 +403,36 @@ button:hover {
 .contact__img {
   margin: 208px 0 0;
   border-radius: 8px;
+  width: 100%;
+  height: auto;
+}
+
+.footer {
+  padding: 158px 0 153.5px 0;
+  background-color: #F9F8FE;
+}
+.footer__wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 80px;
+}
+.footer__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  gap: 16px;
+}
+.footer__newsletter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 48px;
+}
+.footer__form {
+  width: 100%;
+}
+.footer__links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 66px;
 }/*# sourceMappingURL=style.css.map */
