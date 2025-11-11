@@ -18,9 +18,9 @@
     font-size: 0.875rem;
     line-height: 100%;
     border-radius: 8px;
-    border: 1px solid variables.$btn-bg;
+    border: 1px solid variables.$border-color;
     &::placeholder {
-      color: variables.$grey-color;
+      color: variables.$off-text-color;
     }
   }
   &__agreement {
@@ -29,6 +29,6 @@
     font-weight: 400;
     font-size: 0.75rem;
     line-height: 160%;
-    color: variables.$grey-color;
+    color: variables.$off-text-color;
   }
 }

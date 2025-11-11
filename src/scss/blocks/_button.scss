@@ -6,12 +6,12 @@
   font-weight: 600;
   font-size: 0.875rem;
   line-height: 100%;
-  border: 1px solid variables.$btn-bg;
+  border: 1px solid variables.$border-color;
   border-radius: 8px;
 
   &_dark {
-    background-color: variables.$btn-bg;
-    color: variables.$main-bg;
+    background-color: variables.$btn-bg-color;
+    color: variables.$main-bg-color;
   }
 
   &_arrow {
