@@ -65,6 +65,10 @@
       justify-content: center;
       gap: 48px;
     }
+
+    &_small-gap {
+      gap: 16px;
+    }
   }
 
   &__point {
@@ -84,6 +88,13 @@
       text-align: center;
       gap: 17px;
     }
+  }
+
+  &__percent {
+    font-family: variables.$ff-poppins;
+    font-weight: 700;
+    font-size: 3.25rem;
+    line-height: 100%;
   }
 
   &__img {

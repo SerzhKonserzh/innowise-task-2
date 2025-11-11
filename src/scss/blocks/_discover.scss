@@ -3,11 +3,15 @@
 .discover {
   padding: 111.5px 0;
   background-color: variables.$secondary-bg;
+  &_small-padding {
+    padding: 92.5px 0;;
+  }
 
   &__wrapper {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 80px;
+    align-items: center;
   }
 
   &__text {

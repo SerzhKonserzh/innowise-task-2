@@ -176,6 +176,9 @@ button:hover {
   justify-content: center;
   gap: 48px;
 }
+.text-block__details_small-gap {
+  gap: 16px;
+}
 .text-block__point {
   display: flex;
   flex-direction: column;
@@ -193,6 +196,12 @@ button:hover {
   align-items: center;
   text-align: center;
   gap: 17px;
+}
+.text-block__percent {
+  font-family: "Poppins", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 3.25rem;
+  line-height: 100%;
 }
 .text-block__img {
   border-radius: 8px;
@@ -229,10 +238,14 @@ button:hover {
   padding: 111.5px 0;
   background-color: #F9F8FE;
 }
+.discover_small-padding {
+  padding: 92.5px 0;
+}
 .discover__wrapper {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 80px;
+  align-items: center;
 }
 .discover__text {
   display: flex;
@@ -247,7 +260,7 @@ button:hover {
 .features {
   padding: 108px 0;
 }
-.features_small {
+.features_small-padding {
   padding: 99px 0 94px 0;
 }
 .features__wrapper {
