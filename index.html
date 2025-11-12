@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="All you need to know about LifeBlend Hub"
+    />
     <link rel="stylesheet" href="./src/css/modern-normalize.css" />
     <link rel="stylesheet" href="./src/css/style.css" />
     <title>Lifestyle</title>
@@ -409,10 +413,12 @@
               aria-label="Newsletter subscription form"
             >
               <div class="subscribe-form__wrapper">
+                <label for="subscribe-email" class="visually-hidden">Email</label>
                 <input
                   class="subscribe-form__input"
                   type="email"
                   name="email"
+                  id="subscribe-email"
                   aria-describedby="subscribe-agreement"
                   placeholder="Enter your email"
                   required
@@ -443,7 +449,9 @@
                 </p>
               </div>
               <div class="text-block__details text-block__details_column">
-                <div class="text-block__point text-block__point_small-gap text-block__point_centered-laptop">
+                <div
+                  class="text-block__point text-block__point_small-gap text-block__point_centered-laptop"
+                >
                   <svg
                     class="button__icon"
                     width="32"
@@ -462,7 +470,9 @@
                     >hello@lifeblendhub.com</a
                   >
                 </div>
-                <div class="text-block__point text-block__point_small-gap text-block__point_centered-laptop">
+                <div
+                  class="text-block__point text-block__point_small-gap text-block__point_centered-laptop"
+                >
                   <svg
                     class="button__icon"
                     width="32"
@@ -477,11 +487,13 @@
                   </p>
                   <a
                     class="text-block__link text-block__link_wide"
-                    href="tel:+1 (555) 123-4567"
+                    href="tel:+1(555)123-4567"
                     >+1 (555) 123-4567</a
                   >
                 </div>
-                <div class="text-block__point text-block__point_small-gap text-block__point_centered-laptop">
+                <div
+                  class="text-block__point text-block__point_small-gap text-block__point_centered-laptop"
+                >
                   <svg
                     class="button__icon"
                     width="32"
@@ -540,11 +552,15 @@
               method="post"
               aria-label="Newsletter subscription form"
             >
-              <div class="subscribe-form__wrapper subscribe-form__wrapper_tablet-column">
+              <div
+                class="subscribe-form__wrapper subscribe-form__wrapper_tablet-column"
+              >
+                <label for="footer-email" class="visually-hidden">Email</label>
                 <input
                   class="subscribe-form__input subscribe-form__input_full-width"
                   type="email"
                   name="email"
+                  id="footer-email"
                   aria-describedby="footer-agreement"
                   placeholder="Your email"
                   required
