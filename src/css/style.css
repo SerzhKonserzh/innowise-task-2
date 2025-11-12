@@ -118,7 +118,7 @@ button:hover {
     color: #FFFFFF;
   }
 }
-.button:focus, .button:focus-visible {
+.button:focus-visible {
   border-radius: 2px;
   outline: 2px solid #005F9F;
 }
@@ -185,7 +185,7 @@ button:hover {
     text-decoration: underline;
   }
 }
-.main-nav__link:focus, .main-nav__link:focus-visible {
+.main-nav__link:focus-visible {
   border-radius: 2px;
   outline: 2px solid #005F9F;
 }
@@ -360,7 +360,7 @@ button:hover {
     text-decoration: underline;
   }
 }
-.text-block__link:focus, .text-block__link:focus-visible {
+.text-block__link:focus-visible {
   border-radius: 2px;
   outline: 2px solid #005F9F;
 }
@@ -549,7 +549,7 @@ button:hover {
     text-decoration: underline;
   }
 }
-.link-list__link:focus, .link-list__link:focus-visible {
+.link-list__link:focus-visible {
   border-radius: 2px;
   outline: 2px solid #005F9F;
 }
