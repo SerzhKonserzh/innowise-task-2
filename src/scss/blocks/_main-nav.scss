@@ -1,4 +1,5 @@
 @use "../global/variables";
+@use "../global/mixins";
 
 .main-nav {
   display: flex;
@@ -9,6 +10,11 @@
     gap: 16px;
     margin: 0;
     padding: 0;
+    @include mixins.vp-768 {
+      flex-direction: column;
+      align-items: center;
+      gap: 50px;
+    }
   }
 
   &__item {
@@ -21,6 +27,9 @@
     font-weight: 400;
     font-size: 1rem;
     line-height: 100%;
+    @include mixins.vp-768 {
+      font-size: 2rem;
+    }
     @media (hover: hover) {
       &:hover {
         text-decoration: underline;

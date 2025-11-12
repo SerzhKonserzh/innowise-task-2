@@ -97,6 +97,10 @@ button:hover {
   clip-path: inset(100%);
 }
 
+.no-scroll {
+  overflow-y: hidden;
+}
+
 .button {
   padding: 12px 23px;
   font-family: "Inter", "Arial", sans-serif;
@@ -154,6 +158,13 @@ button:hover {
   margin: 0;
   padding: 0;
 }
+@media (max-width: 768px) {
+  .main-nav__list {
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+}
 .main-nav__item {
   padding: 0 8px;
 }
@@ -163,6 +174,11 @@ button:hover {
   font-weight: 400;
   font-size: 1rem;
   line-height: 100%;
+}
+@media (max-width: 768px) {
+  .main-nav__link {
+    font-size: 2rem;
+  }
 }
 @media (hover: hover) {
   .main-nav__link:hover {
@@ -188,6 +204,7 @@ button:hover {
   }
 }
 .header__burger {
+  z-index: 5;
   position: relative;
   display: none;
   width: 30px;
@@ -198,20 +215,55 @@ button:hover {
     display: block;
   }
 }
+@media (hover: hover) {
+  .header__burger:hover {
+    cursor: pointer;
+  }
+}
 .header__burger::before, .header__burger::after {
   content: "";
   position: absolute;
   left: 0;
+  top: 0;
   height: 2px;
   width: 100%;
   background-color: #000000;
+  transition: all 0.3s ease;
 }
 .header__burger::after {
-  bottom: 0;
+  top: 100%;
+}
+.header__burger_active {
+  height: 30px;
+}
+.header__burger_active::before, .header__burger_active::after {
+  top: 50%;
+}
+.header__burger_active::before {
+  transform: rotate(-45deg);
+}
+.header__burger_active::after {
+  transform: rotate(45deg);
+}
+.header__btn {
+  z-index: 5;
 }
 @media (max-width: 768px) {
   .header__nav {
-    display: none;
+    z-index: 4;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    left: -100%;
+    top: 0px;
+    background-color: #FFFFFF;
+    height: 100%;
+    width: 100%;
+    transition: 0.3s ease;
+  }
+  .header__nav_active {
+    left: 0;
   }
 }
 
