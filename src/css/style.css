@@ -105,10 +105,24 @@ button:hover {
   line-height: 100%;
   border: 1px solid #000000;
   border-radius: 8px;
+  transition: all 0.3s ease;
+}
+@media (hover: hover) {
+  .button:hover {
+    background-color: #474747;
+    border-color: #474747;
+    color: #FFFFFF;
+  }
 }
 .button_dark {
   background-color: #000000;
   color: #FFFFFF;
+}
+@media (hover: hover) {
+  .button_dark:hover {
+    background-color: #474747;
+    border-color: #474747;
+  }
 }
 .button_arrow {
   display: flex;
@@ -116,6 +130,14 @@ button:hover {
   gap: 19px;
   padding: 12px 7.5px 12px 0;
   border: 0;
+}
+@media (hover: hover) {
+  .button_arrow:hover {
+    background-color: transparent;
+    color: #000000;
+    text-decoration: underline;
+    gap: 10px;
+  }
 }
 
 .main-nav {
@@ -137,6 +159,11 @@ button:hover {
   font-weight: 400;
   font-size: 1rem;
   line-height: 100%;
+}
+@media (hover: hover) {
+  .main-nav__link:hover {
+    text-decoration: underline;
+  }
 }
 
 .header {
@@ -267,6 +294,11 @@ button:hover {
   font-weight: 400;
   font-size: 1rem;
   line-height: 160%;
+}
+@media (hover: hover) {
+  .text-block__link:hover {
+    text-decoration: underline;
+  }
 }
 .text-block__link_underline {
   text-decoration: underline;
@@ -447,6 +479,11 @@ button:hover {
   font-weight: 400;
   font-size: 1rem;
   line-height: 160%;
+}
+@media (hover: hover) {
+  .link-list__link:hover {
+    text-decoration: underline;
+  }
 }
 
 .hero {

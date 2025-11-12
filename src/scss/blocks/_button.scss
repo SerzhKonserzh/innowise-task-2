@@ -1,4 +1,4 @@
-@use '../global/variables';
+@use "../global/variables";
 
 .button {
   padding: 12px 23px;
@@ -8,10 +8,24 @@
   line-height: 100%;
   border: 1px solid variables.$border-color;
   border-radius: 8px;
+  transition: all 0.3s ease;
+  @media (hover: hover) {
+    &:hover {
+      background-color: variables.$hover-color;
+      border-color: variables.$hover-color;
+      color: variables.$main-bg-color;
+    }
+  }
 
   &_dark {
     background-color: variables.$btn-bg-color;
     color: variables.$main-bg-color;
+    @media (hover: hover) {
+      &:hover {
+        background-color: variables.$hover-color;
+        border-color: variables.$hover-color;
+      }
+    }
   }
 
   &_arrow {
@@ -20,5 +34,13 @@
     gap: 19px;
     padding: 12px 7.5px 12px 0;
     border: 0;
+    @media (hover: hover) {
+      &:hover {
+        background-color: transparent;
+        color: variables.$border-color;
+        text-decoration: underline;
+        gap: 10px;
+      }
+    }
   }
 }

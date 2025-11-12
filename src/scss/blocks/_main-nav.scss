@@ -21,5 +21,10 @@
     font-weight: 400;
     font-size: 1rem;
     line-height: 100%;
+    @media (hover: hover) {
+      &:hover {
+        text-decoration: underline;
+      }
+    }
   }
 }
