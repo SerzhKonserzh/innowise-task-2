@@ -1,0 +1,86 @@
+@use "../global/variables";
+@use "../global/mixins";
+
+.header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background-color: variables.$main-bg-color;
+  @include mixins.vp-768 {
+    align-items: center;
+  }
+
+  &__burger {
+    z-index: 5;
+    position: relative;
+    display: none;
+    width: 30px;
+    height: 10px;
+    
+
+    @include mixins.vp-768 {
+      display: block;
+    }
+
+    @media (hover: hover) {
+      &:hover {
+        cursor: pointer;
+      }
+    }
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      height: 2px;
+      width: 100%;
+      background-color: variables.$border-color;
+      transition: all 0.3s ease;
+    }
+
+    &::after {
+      top: 100%;
+    }
+
+    &_active {
+      height: 30px;
+      &::before,
+      &::after {
+        top: 50%;
+      }
+      &::before {
+        transform: rotate(-45deg);
+      }
+      &::after {
+        transform: rotate(45deg);
+      }
+    }
+  }
+
+  &__btn {
+    z-index: 5;
+  }
+
+  &__nav {
+    @include mixins.vp-768 {
+      z-index: 4;
+      position: fixed;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      left: -100%;
+      top: 0px;
+      background-color: variables.$main-bg-color;
+      height: 100%;
+      width: 100%;
+      transition: 0.3s ease;
+      &_active {
+        left: 0;
+      }
+    }
+  }
+}

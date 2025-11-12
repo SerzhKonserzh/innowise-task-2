@@ -1,0 +1,51 @@
+@use "../global/variables";
+
+.button {
+  padding: 12px 23px;
+  font-family: variables.$ff-inter;
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 100%;
+  border: 1px solid variables.$border-color;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  @media (hover: hover) {
+    &:hover {
+      background-color: variables.$hover-color;
+      border-color: variables.$hover-color;
+      color: variables.$main-bg-color;
+    }
+  }
+  
+  &:focus-visible {
+    border-radius: 2px;
+    outline: 2px solid variables.$outline-color;
+  }
+
+  &_dark {
+    background-color: variables.$btn-bg-color;
+    color: variables.$main-bg-color;
+    @media (hover: hover) {
+      &:hover {
+        background-color: variables.$hover-color;
+        border-color: variables.$hover-color;
+      }
+    }
+  }
+
+  &_arrow {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    padding: 12px 7.5px 12px 0;
+    border: 0;
+    @media (hover: hover) {
+      &:hover {
+        background-color: transparent;
+        color: variables.$border-color;
+        text-decoration: underline;
+        gap: 10px;
+      }
+    }
+  }
+}

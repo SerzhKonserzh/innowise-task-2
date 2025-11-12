@@ -1,0 +1,49 @@
+@use "../global/variables";
+@use "../global/mixins";
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  gap: 16px;
+
+  &__wrapper {
+    display: flex;
+    gap: 16px;
+    @include mixins.vp-550 {
+      flex-direction: column;
+    }
+    &_tablet-column {
+      @include mixins.vp-1024 {
+        flex-direction: column;
+      }
+    }
+  }
+  &__input {
+    padding: 11.5px 16px;
+    width: 373px;
+    font-family: variables.$ff-inter;
+    font-weight: 400;
+    font-size: 0.875rem;
+    line-height: 100%;
+    border-radius: 8px;
+    border: 1px solid variables.$border-color;
+    @include mixins.vp-550 {
+      width: 100%;
+    }
+    &_full-width {
+      width: 100%;
+    }
+    &::placeholder {
+      color: variables.$off-text-color;
+    }
+  }
+  &__agreement {
+    text-align: center;
+    font-family: variables.$ff-poppins;
+    font-weight: 400;
+    font-size: 0.75rem;
+    line-height: 160%;
+    color: variables.$off-text-color;
+  }
+}

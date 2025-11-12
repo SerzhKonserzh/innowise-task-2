@@ -1,0 +1,19 @@
+@use "../global/variables";
+
+@mixin vp-1024 {
+  @media (max-width: variables.$vp-laptop) {
+    @content;
+  }
+}
+
+@mixin vp-768 {
+  @media (max-width: variables.$vp-tablet) {
+    @content;
+  }
+}
+
+@mixin vp-550 {
+  @media (max-width: variables.$vp-mobile) {
+    @content;
+  }
+}

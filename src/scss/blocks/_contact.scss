@@ -1,0 +1,46 @@
+@use "../global/variables";
+@use "../global/mixins";
+
+.contact {
+  padding: 90px 0;
+  background-color: variables.$secondary-bg-color;
+
+  &__wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 80px;
+    @include mixins.vp-1024 {
+      display: flex;
+      flex-direction: column;
+    }
+    @include mixins.vp-768 {
+      gap: 40px;
+    }
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 52px;
+    @include mixins.vp-1024 {
+      align-items: center;
+    }
+  }
+
+  &__button {
+    margin: 8px 0 0 0;
+  }
+
+  &__img {
+    margin: 208px 0 0;
+    border-radius: 8px;
+    width: 100%;
+    height: auto;
+    @include mixins.vp-1024 {
+      margin: 0;
+      width: 80%;
+    }
+  }
+}

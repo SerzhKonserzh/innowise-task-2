@@ -1,0 +1,32 @@
+@use "../global/mixins";
+
+html {
+  @include mixins.vp-1024 {
+    font-size: 14px;
+  }
+  @include mixins.vp-550 {
+    font-size: 12px;
+  }
+}
+
+main {
+  padding: 68px 0 0;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+
+  &:hover {
+    cursor: pointer;
+  }
+}

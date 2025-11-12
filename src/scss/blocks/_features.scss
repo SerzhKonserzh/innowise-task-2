@@ -1,0 +1,32 @@
+@use "../global/mixins";
+
+.features {
+  padding: 109px 0;
+  @include mixins.vp-768 {
+    padding: 70px 0;
+  }
+  &_small-padding {
+    padding: 99px 0 94px 0;
+    @include mixins.vp-768 {
+      padding: 70px 0;
+    }
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    @include mixins.vp-768 {
+      gap: 40px;
+      align-items: center;
+    }
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    @include mixins.vp-768 {
+      align-items: center;
+    }
+  }
+}

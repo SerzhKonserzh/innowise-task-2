@@ -1,0 +1,44 @@
+@use "../global/variables";
+@use "../global/mixins";
+
+.main-nav {
+  display: flex;
+  align-items: center;
+
+  &__list {
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    @include mixins.vp-768 {
+      flex-direction: column;
+      align-items: center;
+      gap: 50px;
+    }
+  }
+
+  &__item {
+    padding: 0 8px;
+  }
+
+  &__link {
+    display: flex;
+    font-family: variables.$ff-inter;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 100%;
+    @include mixins.vp-768 {
+      font-size: 2rem;
+    }
+    @media (hover: hover) {
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+    
+    &:focus-visible {
+      border-radius: 2px;
+      outline: 2px solid variables.$outline-color;
+    }
+  }
+}
