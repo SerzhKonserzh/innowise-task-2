@@ -12,7 +12,7 @@
   }
 }
 
-@mixin vp-320 {
+@mixin vp-550 {
   @media (max-width: variables.$vp-mobile) {
     @content;
   }

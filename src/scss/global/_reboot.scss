@@ -4,6 +4,9 @@ html {
   @include mixins.vp-1024 {
     font-size: 14px;
   }
+  @include mixins.vp-550 {
+    font-size: 12px;
+  }
 }
 
 li {

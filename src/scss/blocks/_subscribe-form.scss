@@ -10,6 +10,9 @@
   &__wrapper {
     display: flex;
     gap: 16px;
+    @include mixins.vp-550 {
+      flex-direction: column;
+    }
     &_tablet-column {
       @include mixins.vp-1024 {
         flex-direction: column;
@@ -25,6 +28,9 @@
     line-height: 100%;
     border-radius: 8px;
     border: 1px solid variables.$border-color;
+    @include mixins.vp-550 {
+      width: 100%;
+    }
     &_full-width {
       width: 100%;
     }

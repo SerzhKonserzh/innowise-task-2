@@ -123,6 +123,9 @@
     flex-direction: column;
     gap: 19px;
     max-width: 290px;
+    @include mixins.vp-550 {
+      align-items: center;
+    }
     &_small {
       max-width: 277px;
     }
@@ -158,6 +161,10 @@
 
   &__img {
     border-radius: 8px;
+    @include mixins.vp-550 {
+      height: auto;
+      width: 90%;
+    }
   }
 
   &__subtitle {
