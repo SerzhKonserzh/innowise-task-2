@@ -1,3 +1,5 @@
+@use "../global/mixins";
+
 .hero {
   padding: 0 0 70px 0;
   &__img {
@@ -6,11 +8,18 @@
     object-fit: cover;
     object-position: bottom;
     margin: 0 0 74px 0;
+    @include mixins.vp-768 {
+      margin: 0 0 20px 0;
+    }
   }
 
   &__wrapper {
     display: flex;
     justify-content: space-between;
     gap: 74px;
+    @include mixins.vp-768 {
+      flex-direction: column;
+      gap: 20px;
+    }
   }
 }

@@ -6,6 +6,12 @@
   }
 }
 
+@mixin vp-768 {
+  @media (max-width: variables.$vp-tablet) {
+    @content;
+  }
+}
+
 @mixin vp-320 {
   @media (max-width: variables.$vp-mobile) {
     @content;

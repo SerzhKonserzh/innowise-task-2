@@ -1,5 +1,41 @@
+@use "../global/variables";
+@use "../global/mixins";
+
 .header {
   display: flex;
   justify-content: space-between;
   padding: 14px 24px;
+  @include mixins.vp-768 {
+    align-items: center;
+  }
+
+  &__burger {
+    position: relative;
+    display: none;
+    width: 30px;
+    height: 10px;
+    @include mixins.vp-768 {
+      display: block;
+    }
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      height: 2px;
+      width: 100%;
+      background-color: variables.$border-color;
+    }
+
+    &::after {
+      bottom: 0;
+    }
+  }
+
+  &__nav {
+    @include mixins.vp-768 {
+      display: none;
+    }
+  }
 }

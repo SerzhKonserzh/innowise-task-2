@@ -4,8 +4,14 @@
 .discover {
   padding: 111.5px 0;
   background-color: variables.$secondary-bg-color;
+  @include mixins.vp-768 {
+    padding: 70px 0;
+  }
   &_small-padding {
-    padding: 92.5px 0;;
+    padding: 92.5px 0;
+    @include mixins.vp-768 {
+      padding: 70px 0;
+    }
   }
 
   &__wrapper {
@@ -17,6 +23,9 @@
       display: flex;
       flex-direction: column;
     }
+    @include mixins.vp-768 {
+      gap: 40px;
+    }
   }
 
   &__text {
@@ -24,6 +33,9 @@
     flex-direction: column;
     justify-content: center;
     gap: 51px;
+    @include mixins.vp-768 {
+      align-items: center;
+    }
   }
 
   &__img {

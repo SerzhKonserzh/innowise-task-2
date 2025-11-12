@@ -7,6 +7,10 @@
     flex-direction: column;
     gap: 22px;
 
+    @include mixins.vp-768 {
+      align-items: center;
+    }
+
     &_limit {
       max-width: 848px;
     }
@@ -27,11 +31,17 @@
     font-weight: 700;
     font-size: 3.25rem;
     line-height: 128%;
+    @include mixins.vp-768 {
+      text-align: center;
+    }
     &_centered {
       text-align: center;
     }
     &_left {
       align-self: start;
+      @include mixins.vp-768 {
+        align-self: center;
+      }
     }
     &_small {
       font-size: 2rem;
@@ -44,6 +54,10 @@
     gap: 20px;
     width: 599px;
     padding: 9px 0 21px;
+    @include mixins.vp-768 {
+      align-items: center;
+      width: 100%;
+    }
   }
 
   &__text {
@@ -53,6 +67,9 @@
     font-weight: 400;
     font-size: 1.125rem;
     line-height: 160%;
+    @include mixins.vp-768 {
+      text-align: center;
+    }
     &_small {
       font-size: 1rem;
     }
@@ -81,6 +98,9 @@
     display: flex;
     flex-wrap: wrap;
     gap: 24px;
+    @include mixins.vp-768 {
+      justify-content: center;
+    }
 
     &_three-elem {
       justify-content: center;
@@ -131,6 +151,9 @@
     font-weight: 700;
     font-size: 3.25rem;
     line-height: 100%;
+    @include mixins.vp-768 {
+      text-align: center;
+    }
   }
 
   &__img {
@@ -143,6 +166,9 @@
     font-weight: 700;
     font-size: 22px;
     line-height: 160%;
+    @include mixins.vp-768 {
+      text-align: center;
+    }
   }
 
   &__buttons {
