@@ -2,9 +2,12 @@
 @use "../global/mixins";
 
 .header {
+  position: fixed;
+  width: 100%;
   display: flex;
   justify-content: space-between;
   padding: 14px 24px;
+  background-color: variables.$main-bg-color;
   @include mixins.vp-768 {
     align-items: center;
   }

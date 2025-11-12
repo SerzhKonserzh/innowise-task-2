@@ -51,6 +51,10 @@
   }
 }
 
+main {
+  padding: 68px 0 0;
+}
+
 li {
   list-style: none;
 }
@@ -136,9 +140,12 @@ button:hover {
 }
 
 .header {
+  position: fixed;
+  width: 100%;
   display: flex;
   justify-content: space-between;
   padding: 14px 24px;
+  background-color: #FFFFFF;
 }
 @media (max-width: 768px) {
   .header {
