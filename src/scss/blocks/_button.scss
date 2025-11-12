@@ -16,6 +16,11 @@
       color: variables.$main-bg-color;
     }
   }
+  &:focus,
+  &:focus-visible {
+    border-radius: 2px;
+    outline: 2px solid variables.$outline-color;
+  }
 
   &_dark {
     background-color: variables.$btn-bg-color;

@@ -114,6 +114,10 @@ button:hover {
     color: #FFFFFF;
   }
 }
+.button:focus, .button:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid #005F9F;
+}
 .button_dark {
   background-color: #000000;
   color: #FFFFFF;
@@ -164,6 +168,10 @@ button:hover {
   .main-nav__link:hover {
     text-decoration: underline;
   }
+}
+.main-nav__link:focus, .main-nav__link:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid #005F9F;
 }
 
 .header {
@@ -299,6 +307,10 @@ button:hover {
   .text-block__link:hover {
     text-decoration: underline;
   }
+}
+.text-block__link:focus, .text-block__link:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid #005F9F;
 }
 .text-block__link_underline {
   text-decoration: underline;
@@ -484,6 +496,10 @@ button:hover {
   .link-list__link:hover {
     text-decoration: underline;
   }
+}
+.link-list__link:focus, .link-list__link:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid #005F9F;
 }
 
 .hero {
